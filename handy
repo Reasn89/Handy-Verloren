@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Phantom‑Meldungen: Wenn das Handy als verloren gemeldet wird</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#071026 0%, #071425 100%); color:#e6eef6;}
+    header{padding:28px 20px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.03)}
+    .brand{display:flex; gap:12px; align-items:center}
+    .logo{width:48px; height:48px; border-radius:8px; background:linear-gradient(135deg,var(--accent),#7c3aed); display:flex; align-items:center; justify-content:center; font-weight:700}
+    main{max-width:900px; margin:32px auto; padding:20px}
+    article{background:var(--card); border-radius:12px; padding:28px; box-shadow:0 6px 30px rgba(3,7,18,0.6)}
+    h1{margin:0 0 8px 0; font-size:26px}
+    .meta{color:var(--muted); font-size:13px; margin-bottom:18px}
+    p{line-height:1.6; color:#d8e6f2}
+    .disclaimer{background:linear-gradient(90deg,#111827,.#081125); border-left:4px solid #ef4444; padding:12px; margin:18px 0; color:#ffdede; border-radius:6px}
+    .notif-sim{margin-top:20px; display:flex; gap:12px; flex-wrap:wrap}
+    .mock-notif{width:260px; padding:14px; border-radius:10px; background:var(--glass); border:1px solid rgba(255,255,255,0.04)}
+    .mock-notif h4{margin:0 0 6px 0; font-size:15px}
+    .mock-notif p{margin:0; font-size:13px; color:var(--muted)}
+    footer{max-width:900px; margin:18px auto; color:var(--muted); font-size:13px; padding:0 20px 40px}
+    .controls{display:flex; gap:8px; margin-top:16px}
+    button{background:transparent; border:1px solid rgba(255,255,255,0.06); padding:8px 10px; border-radius:8px; color:inherit; cursor:pointer}
+    .kbd{background:#03111a; padding:6px 8px; border-radius:6px; border:1px solid rgba(255,255,255,0.02); font-family:monospace}
+    @media (max-width:640px){main{padding:12px} .mock-notif{width:100%}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">FS</div>
+      <div>
+        <div style="font-weight:600">FauxStory</div>
+        <div style="font-size:12px;color:var(--muted)">Satirische Nachrichten • FIKTION</div>
+      </div>
+    </div>
+    <div style="text-align:right;color:var(--muted);font-size:13px">Veröffentlicht: 4. November 2025 — FIKTION</div>
+  </header>
+
+  <main>
+    <article>
+      <h1>Phantom‑Meldungen: Warum plötzlich iOS‑ und Android‑Nutzer Benachrichtigungen bekommen, dass ihr Handy verloren sei</h1>
+      <div class="meta">Autor: L. Beispiel • Kategorie: Technik & Gesellschaft • Lesedauer: 3 Min.</div>
+
+      <div class="disclaimer"><strong>Eilmeldung:</strong> Warnung.</div>
+
+      <p>In den vergangenen Tagen berichteten „Betroffene“ davon, dass ihr Smartphone plötzlich Meldungen erhält mit dem Betreff „Dein Gerät wurde als verloren markiert“. Die Meldungen erscheinen scheinbar sowohl auf iOS‑ als auch auf Android‑Geräten und enthalten Hinweise, das Gerät zu sperren, einen Finderkontakt anzugeben oder einem Link zu folgen, um den Verluststatus zu bestätigen.</p>
+
+      <p>Die beobachteten Meldungen in dieser erfundenen Erzählung sind bemerkenswert konsistent: Formulierungen wie „Ihr Gerät wurde als verloren gemeldet“, „Sperre dein Gerät jetzt“ und „Weitere Informationen hier“ tauchen wiederholt auf. Die Mitteilungen wirken auf den ersten Blick wegen ihres nüchternen Layouts und des offiziellen Tons glaubwürdig — ein klassisches Szenario für Verunsicherung.</p>
+
+      <p>In dieser Fabelgeschichte führten Ermittlungen (von fiktiven Sicherheitsforscherinnen) zu folgenden Erkenntnissen: Die Mitteilungen stammen nicht von den normalen System‑Find‑My‑Diensten der Betriebssysteme, sondern von einer Reihe automatisierter Webhooks, die über Drittanbieter‑APIs falsche «Verloren»-Signale auslösen.</p>
+
+      <h3>Wie die Attacke hätte funktionieren können</h3>
+      <p>Eine böswillige Drittseite sendet einen massenhaften API‑Aufruf an ein (fiktives) Tracking‑Zwischenportal. Dieses Portal wiederum generiert sogenannte Status‑Änderungen, die an Gerätebenachrichtigungsdienste weitergereicht werden. Nutzerinnen und Nutzer erhalten daraufhin lokal auf dem Gerät eine Push‑Nachricht, die wie eine Systemmeldung wirkt. In Wirklichkeit würden ernsthafte Dienste strengere Authentifizierungs‑ und Signaturprüfung verwenden.</p>
+
+      <h3>Beispiel für eine typische Meldung</h3>
+      <div class="mock-notif" style="margin-bottom:10px">
+        <h4>Dein Gerät wurde als verloren markiert</h4>
+        <p>Wenn du dieser Markierung widersprechen möchtest, bestätige deine Identität unter <span class="kbd">faux.example/verify</span></p>
+      </div>
+
+      <p>Im wirklichen Leben gilt: Niemals Links in unerwarteten Systemnachrichten anklicken. Stattdessen die offizielle Geräte‑Find‑Funktion über die Betriebssysteme aufrufen oder den Anbieter kontaktieren.</p>
+
+      <div class="controls">
+        <button id="showNotif">Mock‑Meldungen anzeigen</button>
+        <button id="clearNotif">Mock‑Meldungen verbergen</button>
+      </div>
+
+      <div class="notif-sim" id="notifArea" aria-live="polite" style="display:none">
+        <div class="mock-notif"><h4>Dein iPhone wurde als verloren gemeldet</h4><p>Öffne <span class="kbd">Einstellungen → [Find My]</span> um den Status zu prüfen.</p></div>
+        <div class="mock-notif"><h4>Gerät: Android • Verloren</h4><p>Kontakt: +49 30 1234 5678 (fiktiv)</p></div>
+        <div class="mock-notif"><h4>Bestätige deine Identität</h4><p>Gehe zu <span class="kbd">faux.example/verify</span> (fiktiver Link)</p></div>
+      </div>
+
+      <h3>Was man in dieser Situation tun sollte</h3>
+      <p>Sollte so etwas tatsächlich auftreten, empfehlen die Expertinnen: Ruhig bleiben, keine Links anklicken, die offizielle Webseite / App des Geräteherstellers öffnen, die Kontoeinstellungen prüfen und im Zweifel die Kontosicherheit zurücksetzen. In unserem Bericht wurden zudem Medien und Verbraucherorganisationen informiert.</p>
+
+      <p>Abschließend:.</p>
+    </article>
+  </main>
